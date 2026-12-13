@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="358" viewBox="0 0 600 358" role="img" aria-labelledby="title description">
+  <title id="title">Shortify request routing</title>
+  <desc id="description">HTTP and gRPC feed the same URL lookup table. A browser requesting a short link receives a 307 redirect to the original address.</desc>
+  <defs>
+    <pattern id="grid" width="15" height="15" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".7" fill="#68806b" opacity=".48"/></pattern>
+    <pattern id="hatch" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(32)"><path d="M0 0v5" stroke="#92a68a" stroke-width=".8"/></pattern>
+    <path id="tick" d="M-5 0H5m-5-5v10" fill="none" stroke="#9cab87" stroke-width=".8"/>
+  </defs>
+  <rect x="10" y="12" width="580" height="334" fill="url(#grid)"/>
+  <g opacity=".8"><use href="#tick" x="17" y="18"/><use href="#tick" x="581" y="18"/><use href="#tick" x="17" y="339"/><use href="#tick" x="581" y="339"/></g>
+
+  <!-- Two independent ports lead to the same lookup table. -->
+  <g fill="none" stroke="#90a481" stroke-width="1" stroke-dasharray="3 5">
+    <path d="m43 129 135 45m-135 52 107 34 29-19m187-120 29-17"/>
+  </g>
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <g fill="none" stroke="#b5bd91" stroke-width="1.5">
+      <path d="m108 111 33 11 22 33 44 14m-96-52 27 9 22 33 45 15"/>
+      <path d="m102 215 36 11 25-16 35 12m-94-1 35 11 25-16 35 12"/>
+      <path d="m301 137 26-14 3-32 31-18m-56 68 27-15 3-32 29-17"/>
+    </g>
+
+    <!-- An etched browser strip represents the Location header at the end of the route. -->
+    <g transform="matrix(.94 .21 0 1 338 47)">
+      <rect x="0" y="0" width="89" height="54" rx="3" fill="#344c38" stroke="#c3cba8" stroke-width="1.6"/>
+      <rect x="5" y="5" width="79" height="44" rx="1" fill="#273c2e" stroke="#97aa88"/>
+      <path d="M5 18h79" fill="none" stroke="#9eaf8d"/>
+      <g fill="#c2c69e"><circle cx="10" cy="11" r="1.4"/><circle cx="15" cy="11" r="1.4"/><circle cx="20" cy="11" r="1.4"/></g>
+      <path d="M17 33h14l4-5m-4 5 4 5m5-7h30m-30 6h22" fill="none" stroke="#d4c784" stroke-width="1.8"/>
+    </g>
+
+    <!-- Shared store. Inset two-column mappings repeat through the depth of the index. -->
+    <path d="m170 173 128-61 92 44-129 66z" fill="#405741" stroke="#cbd3b2" stroke-width="1.7"/>
+    <path d="m170 173 91 49v64l-91-49z" fill="#2c4433" stroke="#aab896" stroke-width="1.5"/>
+    <path d="m261 222 129-66v64l-129 66z" fill="#293e30" stroke="#aab896" stroke-width="1.5"/>
+    <g transform="matrix(.86 -.43 .7 .35 177 173)">
+      <rect x="0" y="0" width="140" height="111" fill="#2a4030" stroke="#9bab89"/>
+      <rect x="7" y="8" width="126" height="95" fill="#324a36" stroke="#aab795" stroke-width="1.4"/>
+      <path d="M7 25h125m-125 19h125m-125 19h125m-125 19h125M43 8v94" fill="none" stroke="#92a785" stroke-width="1.5"/>
+      <path d="M14 17h18m18 0h46" fill="none" stroke="#d4c784" stroke-width="3"/>
+      <g fill="none" stroke="#c3c7a2" stroke-width="2.3">
+        <path d="M14 34h16m20 0h65m-101 20h20m16 0h51m-87 18h14m22 0h72m-108 19h18m18 0h59"/>
+      </g>
+    </g>
+    <g fill="none" stroke="#93a787" stroke-width="1.2">
+      <path d="m176 183 79 42m-79-32 79 42m-79-31 79 42m-79-31 79 42m-79-31 79 42"/>
+      <path d="m267 226 116-59m-116 69 116-59m-116 70 116-59m-116 70 116-59m-116 70 116-59"/>
+    </g>
+    <path d="m170 237 91 49 129-66v7l-129 66-91-49z" fill="#314936" stroke="#a9b592" stroke-width="1.3"/>
+    <path d="m170 237 91 49v7l-91-49z" fill="url(#hatch)" stroke="#9baa89"/>
+
+    <!-- Protocol plates have matching sockets and different channel signatures. -->
+    <g fill="#334b36" stroke="#b4c29f" stroke-width="1.5">
+      <path d="m43 96 24-14 55 18v15l-24 15-55-18z"/>
+      <path d="m43 199 24-14 55 18v15l-24 15-55-18z"/>
+    </g>
+    <g fill="#405741" stroke="#b4c29f" stroke-width="1.3">
+      <path d="m43 96 24-14 55 18-24 15z"/>
+      <path d="m43 199 24-14 55 18-24 15z"/>
+    </g>
+    <g fill="none" stroke="#98ab8a" stroke-width="1.2"><path d="M98 115v15m0 88v15m-48-126 41 13m-41 90 41 13"/></g>
+    <g stroke="#d1c78d" fill="none" stroke-width="1.8">
+      <path d="m66 92 23 7m-31-3 23 8m-12 94 24 8m-33-4 14 5m7 2 4 1"/>
+    </g>
+    <g fill="#d9cb86"><circle cx="117" cy="109" r="2.5"/><circle cx="117" cy="212" r="2.5"/></g>
+  </g>
+  <g fill="none" stroke="#c3bf8a" stroke-width="1.2">
+    <path d="M67 84V63m0 169v26m294-60 31 16h26m-2-142 16-18h14"/>
+    <g fill="#d9cb86"><circle cx="67" cy="84" r="2.7"/><circle cx="67" cy="232" r="2.7"/><circle cx="361" cy="198" r="2.7"/><circle cx="416" cy="72" r="2.7"/></g>
+  </g>
+  <g fill="#e1dec2" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="19">
+    <text x="44" y="55">HTTP</text>
+    <text x="44" y="283">gRPC</text>
+    <text x="427" y="220">URL store</text>
+    <text x="452" y="61">307 redirect</text>
+  </g>
+</svg>

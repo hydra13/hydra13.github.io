@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="358" viewBox="0 0 600 358" role="img" aria-labelledby="title description">
+  <title id="title">GophKeeper client workbench</title>
+  <desc id="description">A single drafting sheet connects four clients: a web list and detail view, a desktop attachment form, a split-pane terminal UI, and the command-line client. Their four branches meet at a task-plan motif.</desc>
+  <defs>
+    <pattern id="grid" width="15" height="15" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".7" fill="#758972" opacity=".48"/></pattern>
+    <pattern id="hatch" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(32)"><path d="M0 0v5" stroke="#90a581" stroke-width="1"/></pattern>
+    <pattern id="keys" x="0" y="0" width="11" height="5" patternUnits="userSpaceOnUse"><path d="M1 1h7" fill="none" stroke="#a5b18c" stroke-width="1.25"/></pattern>
+    <g id="tick" stroke="#91a381" stroke-width=".8"><path d="M-5 0H5m-5-5v10"/></g>
+  </defs>
+  <rect x="10" y="12" width="580" height="334" fill="url(#grid)"/>
+  <g opacity=".8"><use href="#tick" x="17" y="18"/><use href="#tick" x="581" y="18"/><use href="#tick" x="17" y="339"/><use href="#tick" x="581" y="339"/></g>
+
+  <!-- Register the four drawings to one continuous, branching work plan. -->
+  <g fill="none" stroke="#9ba98a" stroke-width="1" stroke-dasharray="2 5" opacity=".7">
+    <path d="M33 176h534M299 22v114m0 85v114"/>
+  </g>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <g stroke="#b3af7e" stroke-width="1.6">
+      <path d="M243 79h18l18 17v39l20 20m0 43-20 20v33l-18 17h-19"/>
+      <path d="M299 155l20-20V96l18-17h27m-65 119 20 20v33l18 17h27"/>
+    </g>
+    <g fill="#283e30" stroke="#b7c19a" stroke-width="1.3">
+      <circle cx="263" cy="81" r="3"/><circle cx="335" cy="81" r="3"/>
+      <circle cx="263" cy="266" r="3"/><circle cx="335" cy="266" r="3"/>
+    </g>
+    <path d="M299 147v60m-12-47 12 12 12-12m-12 30 12-12" stroke="#d3c784" stroke-width="2.1"/>
+    <g fill="#d7cc8e" stroke="#304633" stroke-width="1.2">
+      <circle cx="299" cy="148" r="4.3"/><circle cx="287" cy="160" r="3.3"/><circle cx="311" cy="160" r="3.3"/>
+      <circle cx="299" cy="172" r="3.8"/><circle cx="311" cy="178" r="3.4"/><circle cx="299" cy="205" r="4.3"/>
+    </g>
+  </g>
+
+  <!-- A wide browser tab and address field distinguish the web list/detail workspace. -->
+  <g transform="matrix(1 -.045 0 1 36 42)" stroke-linejoin="round">
+    <path d="M5 6h57l7 8h142v87H5z" fill="#2c4333" stroke="#879a7d"/>
+    <path d="M0 4q0-4 4-4h52l8 9h138q4 0 4 4v80q0 3-3 3H3q-3 0-3-3Z" fill="#344b39" stroke="#c3cba9" stroke-width="1.7"/>
+    <path d="M6 17h193v72H6z" fill="#253b2d" stroke="#8ca17f"/>
+    <path d="M6 34h193" fill="none" stroke="#8ca17f"/>
+    <path d="M23 23h154q4 0 4 4t-4 4H23q-4 0-4-4t4-4z" fill="#415941" stroke="#889f7d"/>
+    <path d="m11 24-3 3 3 3m16-3h34" fill="none" stroke="#c6ca9e" stroke-width="1.2"/>
+    <g fill="#b9c3a0"><circle cx="10" cy="8" r="1.5"/><circle cx="16" cy="8" r="1.5"/><circle cx="22" cy="8" r="1.5"/></g>
+    <path d="M74 34v54" stroke="#809579"/>
+    <path d="M10 40h58v12H10z" fill="#4a6047"/>
+    <path d="M11 40v12" stroke="#d6c77e" stroke-width="2.5"/>
+    <g fill="none" stroke="#b4c29b" stroke-width="1.6"><path d="M19 46h32m-32 14h37m-37 12h26"/></g>
+    <path d="M84 45h63" stroke="#d1ca92" stroke-width="2.5"/>
+    <g stroke="#a1b18d" stroke-width="1.35"><path d="M84 55h103M84 61h77m-77 9h48m-48 7h66"/></g>
+  </g>
+
+  <!-- An all-in-one display carries the native add-record form and its attachment field. -->
+  <g transform="matrix(1 .04 0 1 363 32)" stroke-linejoin="round">
+    <path d="m7 4 5-4h161l7 5v84l-6 7H7z" fill="#2c4333" stroke="#94a583"/>
+    <path d="M2 5q0-5 5-5h162q6 0 6 6v82q0 6-5 6H7q-5 0-5-6Z" fill="#52674d" stroke="#c6cdab" stroke-width="1.6"/>
+    <path d="M8 7h161v73H8z" fill="#263d2e" stroke="#99ad8b"/>
+    <path d="M8 19h161" stroke="#72886e"/>
+    <g fill="#bfc6a2"><circle cx="13" cy="13" r="1.2"/><circle cx="18" cy="13" r="1.2"/><circle cx="23" cy="13" r="1.2"/></g>
+    <path d="M21 27h39m-39 17h23" stroke="#c3cba7" stroke-width="1.7"/>
+    <path d="M21 31h134v7H21zm0 17h134v10H21z" fill="#344b39" stroke="#8ba07f"/>
+    <path d="M30 34h49m-38 19h57" stroke="#acb997"/>
+    <path d="m27 54 4-4q3-3 5-1 2 2-1 5l-4 4q-3 2-5 0t1-6l4-4" stroke="#dbc986" stroke-width="1.5" fill="none"/>
+    <rect x="122" y="64" width="33" height="8" rx="1" fill="#948e65" stroke="#d7c88d"/>
+    <circle cx="89" cy="87" r="1.9" fill="#c6cda6"/>
+    <path d="m77 95-2 12-16 5h61l-16-5-2-12z" fill="#4b6149" stroke="#bbc5a4" stroke-width="1.4"/>
+    <path d="M59 112v3h61v-3" stroke="#91a482" fill="#344b39"/>
+  </g>
+
+  <!-- A terminal text grid, split panes and keybar identify the TUI. -->
+  <g transform="matrix(1 -.045 0 1 42 204)" stroke-linejoin="round">
+    <path d="m2 3 5-4h184l5 4v94H2Z" fill="#334b38" stroke="#899c7b"/>
+    <path d="M0 4q0-3 3-3h184q4 0 4 4v86q0 3-3 3H3q-3 0-3-3Z" fill="#384f3b" stroke="#c1c9a6" stroke-width="1.6"/>
+    <path d="M5 7h181v80H5z" fill="#203529" stroke="#98ac86"/>
+    <path d="M12 16h10m27 0h19v58H12V16m62 0h15m17 0h73v58H74V16" fill="none" stroke="#a2b48a" stroke-width="1.2"/>
+    <path d="M26 16h18m48 0h10" stroke="#d8cd95" stroke-width="2"/>
+    <path d="M15 27h50v10H15z" fill="#596b4b"/>
+    <path d="m18 29 3 3-3 3m6-4h24" stroke="#e0d7a7" fill="none" stroke-width="1.3"/>
+    <g stroke="#afbb91" stroke-width="1.45" fill="none"><path d="M22 44h30m-30 10h22m-22 10h33M81 28h55m-55 12h89m-89 7h77m-77 7h86m-86 7h41"/></g>
+    <g fill="#829773"><path d="M12 79h28v4H12zm34 0h34v4H46zm39 0h22v4H85z"/></g>
+    <path d="M0 93h191l6-3" fill="none" stroke="#91a383"/>
+  </g>
+
+  <!-- An open command notebook with a physical keyboard has a different silhouette again. -->
+  <g transform="matrix(1 .025 0 1 358 195)" stroke-linejoin="round">
+    <path d="m23 8 6-5h142q3 0 3 4l-3 65-6 5H20z" fill="#344d39" stroke="#a3b391"/>
+    <path d="M21 9q0-5 4-5h141q5 0 5 5l-4 65H17z" fill="#425b43" stroke="#cbd2ad" stroke-width="1.65"/>
+    <path d="M27 10h136l-3 56H24z" fill="#203629" stroke="#8ba080"/>
+    <g font-family="ui-monospace,Menlo,Consolas,monospace" font-size="12" fill="#dacd8d">
+      <text x="34" y="31">&gt; list</text><text x="34" y="53">&gt; sync</text>
+    </g>
+    <path d="M83 51h8v2h-8z" fill="#c6c9a2"/>
+    <path d="M17 74h150l29 22-4 4H0l-4-4z" fill="#465c45" stroke="#c0c8a4" stroke-width="1.65"/>
+    <path d="M21 77h143l16 12H10z" fill="url(#keys)" stroke="#819575" stroke-width=".9"/>
+    <path d="M74 91h43l4 4H71z" fill="#334c39" stroke="#92a584"/>
+    <path d="M-3 96h198" stroke="#d0d1a9"/>
+  </g>
+
+  <g stroke="#b5bd91" fill="none" stroke-width="1.1"><path d="m38 141 8 11h11m301-16 8 16h11m-338 144 7 17h11m297-19 10 19h12"/></g>
+  <g fill="#e1dec2" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="22" font-weight="550">
+    <text x="65" y="159">Web</text><text x="385" y="159">Desktop</text>
+    <text x="65" y="322">TUI</text><text x="385" y="322">CLI</text>
+  </g>
+</svg>

@@ -1,0 +1,382 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="2220" viewBox="0 0 800 1110" role="group" aria-labelledby="title description" xml:lang="en">
+<!-- Source: hydra13/gophkeeper, .memory-bank/steps.md. Routes to the same task may share a trunk. -->
+<title id="title">GophKeeper task dependencies</title>
+<desc id="description">All 23 tasks and 80 direct dependencies. Each arrow points from a prerequisite to the task that needs it. The heavier gold arrows follow the documented critical path from T1 to T23.</desc>
+<style>
+    text { font-family: "Source Sans 3", Seravek, "Gill Sans", "Segoe UI", sans-serif; fill: #f0eddd; }
+    .heading { font-size: 26px; font-weight: 650; letter-spacing: -.5px; }
+    .detail { font-size: 15px; fill: #cfd3c5; }
+    .legend { font-size: 14px; fill: #cfd3c5; }
+    .detail, .mono, .node text { font-family: "IBM Plex Mono", ui-monospace, Menlo, Consolas, monospace; }
+    .node text { text-anchor: middle; font-size: 14px; font-weight: 650; }
+    .node rect { fill: #293e31; stroke: #a9b592; stroke-width: 1.3; }
+    .node.critical rect { fill: #383e2b; stroke: #d7cd89; stroke-width: 1.7; }
+    .edge { stroke: #93a386; stroke-width: 1.4; marker-end: url(#arrow); }
+    .edge.critical { stroke: #d7cd89; stroke-width: 2.8; marker-end: url(#critical-arrow); }
+    .task-name { font-size: 15px; }
+    .requires { font-size: 11px; fill: #a9b5a2; }
+    .task-id { font-size: 14px; fill: #bec9ad; }
+    .task-id.critical { fill: #d7cd89; }
+    .node:is(:hover, :focus) rect { stroke: #f0eddd; stroke-width: 3; }
+    svg:has(.node:is(:hover, :focus)) .edge { visibility: hidden; }
+    svg:has(#task-1:is(:hover, :focus)) :is([data-from="1"], [data-to="1"]) { visibility: visible; }
+    svg:has(#task-2:is(:hover, :focus)) :is([data-from="2"], [data-to="2"]) { visibility: visible; }
+    svg:has(#task-3:is(:hover, :focus)) :is([data-from="3"], [data-to="3"]) { visibility: visible; }
+    svg:has(#task-4:is(:hover, :focus)) :is([data-from="4"], [data-to="4"]) { visibility: visible; }
+    svg:has(#task-5:is(:hover, :focus)) :is([data-from="5"], [data-to="5"]) { visibility: visible; }
+    svg:has(#task-6:is(:hover, :focus)) :is([data-from="6"], [data-to="6"]) { visibility: visible; }
+    svg:has(#task-7:is(:hover, :focus)) :is([data-from="7"], [data-to="7"]) { visibility: visible; }
+    svg:has(#task-8:is(:hover, :focus)) :is([data-from="8"], [data-to="8"]) { visibility: visible; }
+    svg:has(#task-9:is(:hover, :focus)) :is([data-from="9"], [data-to="9"]) { visibility: visible; }
+    svg:has(#task-10:is(:hover, :focus)) :is([data-from="10"], [data-to="10"]) { visibility: visible; }
+    svg:has(#task-11:is(:hover, :focus)) :is([data-from="11"], [data-to="11"]) { visibility: visible; }
+    svg:has(#task-12:is(:hover, :focus)) :is([data-from="12"], [data-to="12"]) { visibility: visible; }
+    svg:has(#task-13:is(:hover, :focus)) :is([data-from="13"], [data-to="13"]) { visibility: visible; }
+    svg:has(#task-14:is(:hover, :focus)) :is([data-from="14"], [data-to="14"]) { visibility: visible; }
+    svg:has(#task-15:is(:hover, :focus)) :is([data-from="15"], [data-to="15"]) { visibility: visible; }
+    svg:has(#task-16:is(:hover, :focus)) :is([data-from="16"], [data-to="16"]) { visibility: visible; }
+    svg:has(#task-17:is(:hover, :focus)) :is([data-from="17"], [data-to="17"]) { visibility: visible; }
+    svg:has(#task-18:is(:hover, :focus)) :is([data-from="18"], [data-to="18"]) { visibility: visible; }
+    svg:has(#task-19:is(:hover, :focus)) :is([data-from="19"], [data-to="19"]) { visibility: visible; }
+    svg:has(#task-20:is(:hover, :focus)) :is([data-from="20"], [data-to="20"]) { visibility: visible; }
+    svg:has(#task-21:is(:hover, :focus)) :is([data-from="21"], [data-to="21"]) { visibility: visible; }
+    svg:has(#task-22:is(:hover, :focus)) :is([data-from="22"], [data-to="22"]) { visibility: visible; }
+    svg:has(#task-23:is(:hover, :focus)) :is([data-from="23"], [data-to="23"]) { visibility: visible; }
+  </style>
+  <defs>
+    <pattern id="draft-grid" width="15" height="15" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r=".7" fill="#84987c" opacity=".4"/>
+    </pattern>
+    <filter id="crossing" filterUnits="userSpaceOnUse" x="0" y="65" width="800" height="331" color-interpolation-filters="sRGB">
+      <feMorphology in="SourceAlpha" operator="dilate" radius="1.6" result="margin"/>
+      <feFlood flood-color="#22372a"/>
+      <feComposite in2="margin" operator="in"/>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <marker id="arrow" markerUnits="userSpaceOnUse" markerWidth="6" markerHeight="6" refX="5.6" refY="3" orient="auto"><path d="M0 0 6 3 0 6Z" fill="#a9b592"/></marker>
+    <marker id="critical-arrow" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="8" refX="7.6" refY="4" orient="auto"><path d="M0 0 8 4 0 8Z" fill="#d7cd89"/></marker>
+  </defs>
+<rect width="800" height="1110" fill="#22372a"/>
+<text x="24" y="41" class="heading">GophKeeper task graph</text>
+<text x="776" y="40" class="detail" text-anchor="end">23 tasks · 80 direct dependencies</text>
+<path d="M24 63H776" stroke="#526652"/>
+<g aria-hidden="true">
+  <rect x="11" y="71" width="778" height="321" fill="url(#draft-grid)"/>
+  <path d="M12 80h10m-5-5v10 M778 80h10m-5-5v10 M12 384h10m-5-5v10 M778 384h10m-5-5v10" fill="none" stroke="#90a483" stroke-width=".8"/>
+</g>
+<g fill="none" stroke-linejoin="round">
+  <g filter="url(#crossing)">
+    <path class="edge" data-from="1" data-to="2" d="M36 222 L36 167 Q36 162 41 162 L69 162 Q72 162 72 159 L72 156"/>
+  </g>
+  <g filter="url(#crossing)">
+    <path class="edge" data-from="2" data-to="4" d="M84 132 L84 113 Q84 108 89 108 L126 108"/>
+    <path class="edge" data-from="3" data-to="4" d="M84 222 L84 219 Q84 216 87 216 L87 216 Q90 216 90 213 L90 167 Q90 162 95 162 L115 162 Q120 162 120 157 L120 131 Q120 126 125 126 L135 126 Q138 126 138 123 L138 120"/>
+  </g>
+  <g filter="url(#crossing)">
+    <path class="edge" data-from="2" data-to="5" d="M96 144 L99 144 Q102 144 102 141 L102 141 Q102 138 105 138 L127 138 Q132 138 132 143 L132 153 Q132 156 135 156 L135 156 Q138 156 138 159 L138 162"/>
+    <path class="edge" data-from="3" data-to="5" d="M96 234 L99 234 Q102 234 102 231 L102 231 Q102 228 105 228 L133 228 Q138 228 138 223 L138 186"/>
+  </g>
+  <g filter="url(#crossing)">
+    <path class="edge" data-from="2" data-to="6" d="M84 156 L84 163 Q84 168 89 168 L91 168 Q96 168 96 173 L96 187 Q96 192 101 192 L127 192 Q132 192 132 197 L132 267 Q132 270 135 270 L135 270 Q138 270 138 273 L138 276"/>
+    <path class="edge" data-from="3" data-to="6" d="M84 246 L84 283 Q84 288 89 288 L126 288"/>
+  </g>
+  <g filter="url(#crossing)">
+    <path class="edge" data-from="2" data-to="7" d="M96 144 L109 144 Q114 144 114 149 L114 219 Q114 222 117 222 L117 222 Q120 222 120 225 L120 339 Q120 342 123 342 L126 342"/>
+    <path class="edge" data-from="3" data-to="7" d="M84 246 L84 249 Q84 252 87 252 L115 252 Q120 252 120 257 L120 339 Q120 342 123 342 L126 342"/>
+  </g>
+  <g filter="url(#crossing)">
+    <path class="edge" data-from="4" data-to="8" d="M150 120 L150 133 Q150 138 155 138 L225 138 Q228 138 228 141 L228 144"/>
+    <path class="edge" data-from="5" data-to="8" d="M150 162 L150 147 Q150 144 153 144 L153 144 Q156 144 156 141 L156 141 Q156 138 159 138 L225 138 Q228 138 228 141 L228 144"/>
+    <path class="edge" data-from="6" data-to="8" d="M162 288 L187 288 Q192 288 192 283 L192 257 Q192 252 197 252 L211 252 Q216 252 216 247 L216 179 Q216 174 221 174 L225 174 Q228 174 228 171 L228 168"/>
+    <path class="edge" data-from="7" data-to="8" d="M150 330 L150 327 Q150 324 153 324 L187 324 Q192 324 192 319 L192 257 Q192 252 197 252 L211 252 Q216 252 216 247 L216 179 Q216 174 221 174 L225 174 Q228 174 228 171 L228 168"/>
+  </g>
+  <g filter="url(#crossing)">
+    <path class="edge" data-from="3" data-to="10" d="M96 234 L99 234 Q102 234 102 237 L102 373 Q102 378 107 378 L229 378 Q234 378 234 373 L234 246"/>
+  </g>
+  <g filter="url(#crossing)">
+    <path class="edge" data-from="4" data-to="11" d="M162 108 L165 108 Q168 108 168 105 L168 105 Q168 102 171 102 L289 102 Q294 102 294 107 L294 222"/>
+    <path class="edge" data-from="5" data-to="11" d="M162 174 L187 174 Q192 174 192 169 L192 107 Q192 102 197 102 L289 102 Q294 102 294 107 L294 222"/>
+    <path class="edge" data-from="8" data-to="11" d="M252 156 L255 156 Q258 156 258 153 L258 107 Q258 102 263 102 L289 102 Q294 102 294 107 L294 222"/>
+    <path class="edge" data-from="9" data-to="11" d="M180 222 L180 219 Q180 216 183 216 L187 216 Q192 216 192 211 L192 107 Q192 102 197 102 L289 102 Q294 102 294 107 L294 222"/>
+  </g>
+  <g filter="url(#crossing)">
+    <path class="edge" data-from="4" data-to="12" d="M150 120 L150 123 Q150 126 153 126 L219 126 Q222 126 222 123 L222 123 Q222 120 225 120 L349 120 Q354 120 354 125 L354 222"/>
+    <path class="edge" data-from="6" data-to="12" d="M150 276 L150 273 Q150 270 153 270 L349 270 Q354 270 354 265 L354 246"/>
+    <path class="edge" data-from="8" data-to="12" d="M240 144 L240 141 Q240 138 243 138 L243 138 Q246 138 246 135 L246 125 Q246 120 251 120 L349 120 Q354 120 354 125 L354 222"/>
+    <path class="edge" data-from="9" data-to="12" d="M180 246 L180 249 Q180 252 183 252 L183 252 Q186 252 186 255 L186 265 Q186 270 191 270 L349 270 Q354 270 354 265 L354 246"/>
+    <path class="edge" data-from="10" data-to="12" d="M246 246 L246 265 Q246 270 251 270 L349 270 Q354 270 354 265 L354 246"/>
+  </g>
+  <g filter="url(#crossing)">
+    <path class="edge" data-from="4" data-to="13" d="M162 108 L165 108 Q168 108 168 111 L168 163 Q168 168 173 168 L205 168 Q210 168 210 173 L210 301 Q210 306 215 306 L351 306 Q354 306 354 309 L354 312"/>
+    <path class="edge" data-from="7" data-to="13" d="M162 342 L205 342 Q210 342 210 337 L210 311 Q210 306 215 306 L351 306 Q354 306 354 309 L354 312"/>
+    <path class="edge" data-from="8" data-to="13" d="M240 168 L240 171 Q240 174 243 174 L247 174 Q252 174 252 179 L252 181 Q252 186 257 186 L271 186 Q276 186 276 191 L276 301 Q276 306 281 306 L351 306 Q354 306 354 309 L354 312"/>
+    <path class="edge" data-from="9" data-to="13" d="M192 234 L195 234 Q198 234 198 231 L198 231 Q198 228 201 228 L205 228 Q210 228 210 233 L210 301 Q210 306 215 306 L351 306 Q354 306 354 309 L354 312"/>
+    <path class="edge" data-from="10" data-to="13" d="M246 246 L246 249 Q246 252 249 252 L271 252 Q276 252 276 257 L276 301 Q276 306 281 306 L351 306 Q354 306 354 309 L354 312"/>
+    <path class="edge" data-from="11" data-to="13" d="M318 234 L321 234 Q324 234 324 237 L324 301 Q324 306 329 306 L351 306 Q354 306 354 309 L354 312"/>
+  </g>
+  <g filter="url(#crossing)">
+    <path class="edge" data-from="4" data-to="14" d="M150 96 L150 93 Q150 90 153 90 L409 90 Q414 90 414 95 L414 222"/>
+    <path class="edge" data-from="7" data-to="14" d="M150 354 L150 357 Q150 360 153 360 L409 360 Q414 360 414 355 L414 246"/>
+    <path class="edge" data-from="8" data-to="14" d="M240 144 L240 95 Q240 90 245 90 L409 90 Q414 90 414 95 L414 222"/>
+    <path class="edge" data-from="9" data-to="14" d="M180 246 L180 279 Q180 282 183 282 L183 282 Q186 282 186 285 L186 355 Q186 360 191 360 L409 360 Q414 360 414 355 L414 246"/>
+    <path class="edge" data-from="11" data-to="14" d="M306 246 L306 355 Q306 360 311 360 L409 360 Q414 360 414 355 L414 246"/>
+    <path class="edge" data-from="13" data-to="14" d="M366 336 L366 355 Q366 360 371 360 L409 360 Q414 360 414 355 L414 246"/>
+  </g>
+  <g filter="url(#crossing)">
+    <path class="edge" data-from="4" data-to="15" d="M150 96 L150 89 Q150 84 155 84 L469 84 Q474 84 474 89 L474 222"/>
+    <path class="edge" data-from="11" data-to="15" d="M318 234 L321 234 Q324 234 324 231 L324 89 Q324 84 329 84 L469 84 Q474 84 474 89 L474 222"/>
+    <path class="edge" data-from="12" data-to="15" d="M366 246 L366 265 Q366 270 371 270 L469 270 Q474 270 474 265 L474 246"/>
+    <path class="edge" data-from="13" data-to="15" d="M366 312 L366 275 Q366 270 371 270 L469 270 Q474 270 474 265 L474 246"/>
+  </g>
+  <g filter="url(#crossing)">
+    <path class="edge" data-from="2" data-to="17" d="M96 144 L99 144 Q102 144 102 147 L102 205 Q102 210 107 210 L157 210 Q162 210 162 205 L162 197 Q162 192 167 192 L529 192 Q534 192 534 187 L534 135 Q534 132 537 132 L540 132"/>
+    <path class="edge" data-from="4" data-to="17" d="M162 108 L181 108 Q186 108 186 113 L186 187 Q186 192 191 192 L529 192 Q534 192 534 187 L534 135 Q534 132 537 132 L540 132"/>
+    <path class="edge" data-from="8" data-to="17" d="M240 168 L240 187 Q240 192 245 192 L529 192 Q534 192 534 187 L534 135 Q534 132 537 132 L540 132"/>
+    <path class="edge" data-from="9" data-to="17" d="M180 222 L180 197 Q180 192 185 192 L529 192 Q534 192 534 187 L534 135 Q534 132 537 132 L540 132"/>
+    <path class="edge" data-from="10" data-to="17" d="M246 222 L246 197 Q246 192 251 192 L529 192 Q534 192 534 187 L534 135 Q534 132 537 132 L540 132"/>
+    <path class="edge" data-from="11" data-to="17" d="M306 222 L306 197 Q306 192 311 192 L529 192 Q534 192 534 187 L534 135 Q534 132 537 132 L540 132"/>
+    <path class="edge" data-from="12" data-to="17" d="M366 222 L366 197 Q366 192 371 192 L529 192 Q534 192 534 187 L534 135 Q534 132 537 132 L540 132"/>
+    <path class="edge" data-from="13" data-to="17" d="M378 324 L381 324 Q384 324 384 321 L384 197 Q384 192 389 192 L529 192 Q534 192 534 187 L534 135 Q534 132 537 132 L540 132"/>
+    <path class="edge" data-from="14" data-to="17" d="M426 222 L426 197 Q426 192 431 192 L529 192 Q534 192 534 187 L534 135 Q534 132 537 132 L540 132"/>
+    <path class="edge" data-from="15" data-to="17" d="M486 222 L486 197 Q486 192 491 192 L529 192 Q534 192 534 187 L534 135 Q534 132 537 132 L540 132"/>
+    <path class="edge" data-from="16" data-to="17" d="M540 222 L540 155 Q540 150 545 150 L549 150 Q552 150 552 147 L552 144"/>
+  </g>
+  <g filter="url(#crossing)">
+    <path class="edge" data-from="2" data-to="18" d="M84 156 L84 193 Q84 198 89 198 L91 198 Q96 198 96 203 L96 211 Q96 216 101 216 L151 216 Q156 216 156 211 L156 203 Q156 198 161 198 L295 198 Q300 198 300 193 L300 179 Q300 174 305 174 L594 174"/>
+    <path class="edge" data-from="3" data-to="18" d="M84 222 L84 203 Q84 198 89 198 L91 198 Q96 198 96 203 L96 211 Q96 216 101 216 L151 216 Q156 216 156 211 L156 203 Q156 198 161 198 L295 198 Q300 198 300 193 L300 179 Q300 174 305 174 L594 174"/>
+    <path class="edge" data-from="10" data-to="18" d="M258 234 L261 234 Q264 234 264 231 L264 203 Q264 198 269 198 L295 198 Q300 198 300 193 L300 179 Q300 174 305 174 L594 174"/>
+    <path class="edge" data-from="16" data-to="18" d="M552 234 L555 234 Q558 234 558 231 L558 179 Q558 174 563 174 L594 174"/>
+    <path class="edge" data-from="17" data-to="18" d="M564 144 L564 169 Q564 174 569 174 L594 174"/>
+  </g>
+  <g filter="url(#crossing)">
+    <path class="edge" data-from="16" data-to="19" d="M540 246 L540 249 Q540 252 543 252 L565 252 Q570 252 570 247 L570 155 Q570 150 575 150 L595 150 Q600 150 600 145 L600 125 Q600 120 605 120 L654 120"/>
+    <path class="edge" data-from="18" data-to="19" d="M618 162 L618 125 Q618 120 623 120 L654 120"/>
+  </g>
+  <g filter="url(#crossing)">
+    <path class="edge" data-from="8" data-to="20" d="M252 156 L255 156 Q258 156 258 159 L258 175 Q258 180 263 180 L583 180 Q588 180 588 185 L588 211 Q588 216 593 216 L663 216 Q666 216 666 219 L666 222"/>
+    <path class="edge" data-from="15" data-to="20" d="M498 234 L501 234 Q504 234 504 231 L504 185 Q504 180 509 180 L583 180 Q588 180 588 185 L588 211 Q588 216 593 216 L663 216 Q666 216 666 219 L666 222"/>
+    <path class="edge" data-from="18" data-to="20" d="M630 174 L633 174 Q636 174 636 177 L636 211 Q636 216 641 216 L663 216 Q666 216 666 219 L666 222"/>
+  </g>
+  <g filter="url(#crossing)">
+    <path class="edge" data-from="8" data-to="21" d="M252 156 L265 156 Q270 156 270 161 L270 283 Q270 288 275 288 L643 288 Q648 288 648 293 L648 327 Q648 330 651 330 L654 330"/>
+    <path class="edge" data-from="9" data-to="21" d="M192 234 L195 234 Q198 234 198 237 L198 283 Q198 288 203 288 L643 288 Q648 288 648 293 L648 327 Q648 330 651 330 L654 330"/>
+    <path class="edge" data-from="18" data-to="21" d="M618 186 L618 283 Q618 288 623 288 L643 288 Q648 288 648 293 L648 327 Q648 330 651 330 L654 330"/>
+  </g>
+  <g filter="url(#crossing)">
+    <path class="edge" data-from="17" data-to="22" d="M576 132 L643 132 Q648 132 648 137 L648 163 Q648 168 653 168 L715 168 Q720 168 720 173 L720 222"/>
+    <path class="edge" data-from="19" data-to="22" d="M678 132 L678 163 Q678 168 683 168 L715 168 Q720 168 720 173 L720 222"/>
+    <path class="edge" data-from="21" data-to="22" d="M690 330 L715 330 Q720 330 720 325 L720 246"/>
+  </g>
+  <g filter="url(#crossing)">
+    <path class="edge" data-from="19" data-to="23" d="M690 120 L763 120 Q768 120 768 125 L768 222"/>
+    <path class="edge" data-from="20" data-to="23" d="M678 222 L678 203 Q678 198 683 198 L763 198 Q768 198 768 203 L768 222"/>
+    <path class="edge" data-from="21" data-to="23" d="M678 318 L678 275 Q678 270 683 270 L763 270 Q768 270 768 265 L768 246"/>
+  </g>
+  <g filter="url(#crossing)">
+    <path class="edge critical" data-from="1" data-to="3" d="M48 234 L60 234"/>
+    <path class="edge critical" data-from="3" data-to="9" d="M96 234 L156 234"/>
+    <path class="edge critical" data-from="9" data-to="10" d="M192 234 L222 234"/>
+    <path class="edge critical" data-from="10" data-to="11" d="M258 234 L282 234"/>
+    <path class="edge critical" data-from="11" data-to="12" d="M318 234 L342 234"/>
+    <path class="edge critical" data-from="12" data-to="14" d="M378 234 L402 234"/>
+    <path class="edge critical" data-from="14" data-to="15" d="M438 234 L462 234"/>
+    <path class="edge critical" data-from="15" data-to="16" d="M498 234 L516 234"/>
+    <path class="edge critical" data-from="16" data-to="20" d="M552 234 L654 234"/>
+    <path class="edge critical" data-from="20" data-to="22" d="M690 234 L708 234"/>
+    <path class="edge critical" data-from="22" data-to="23" d="M744 234 L756 234"/>
+  </g>
+</g>
+<g id="task-1" data-task="1" class="node critical" tabindex="0" role="img" aria-label="T1. Repository layout. Direct prerequisites: none.">
+  <title>T1. Repository layout. Direct prerequisites: none.</title>
+  <rect x="12" y="222" width="36" height="24" rx="2"/>
+  <text x="30" y="238.5">T1</text>
+</g>
+<g id="task-2" data-task="2" class="node" tabindex="0" role="img" aria-label="T2. Development tools. Direct prerequisites: T1.">
+  <title>T2. Development tools. Direct prerequisites: T1.</title>
+  <rect x="60" y="132" width="36" height="24" rx="2"/>
+  <text x="78" y="148.5">T2</text>
+</g>
+<g id="task-3" data-task="3" class="node critical" tabindex="0" role="img" aria-label="T3. Domain model. Direct prerequisites: T1.">
+  <title>T3. Domain model. Direct prerequisites: T1.</title>
+  <rect x="60" y="222" width="36" height="24" rx="2"/>
+  <text x="78" y="238.5">T3</text>
+</g>
+<g id="task-4" data-task="4" class="node" tabindex="0" role="img" aria-label="T4. gRPC contracts. Direct prerequisites: T2, T3.">
+  <title>T4. gRPC contracts. Direct prerequisites: T2, T3.</title>
+  <rect x="126" y="96" width="36" height="24" rx="2"/>
+  <text x="144" y="112.5">T4</text>
+</g>
+<g id="task-5" data-task="5" class="node" tabindex="0" role="img" aria-label="T5. HTTP auth endpoints. Direct prerequisites: T2, T3.">
+  <title>T5. HTTP auth endpoints. Direct prerequisites: T2, T3.</title>
+  <rect x="126" y="162" width="36" height="24" rx="2"/>
+  <text x="144" y="178.5">T5</text>
+</g>
+<g id="task-6" data-task="6" class="node" tabindex="0" role="img" aria-label="T6. HTTP records endpoints. Direct prerequisites: T2, T3.">
+  <title>T6. HTTP records endpoints. Direct prerequisites: T2, T3.</title>
+  <rect x="126" y="276" width="36" height="24" rx="2"/>
+  <text x="144" y="292.5">T6</text>
+</g>
+<g id="task-7" data-task="7" class="node" tabindex="0" role="img" aria-label="T7. HTTP sync/uploads/health. Direct prerequisites: T2, T3.">
+  <title>T7. HTTP sync/uploads/health. Direct prerequisites: T2, T3.</title>
+  <rect x="126" y="330" width="36" height="24" rx="2"/>
+  <text x="144" y="346.5">T7</text>
+</g>
+<g id="task-8" data-task="8" class="node" tabindex="0" role="img" aria-label="T8. Server startup, TLS. Direct prerequisites: T4, T5, T6, T7.">
+  <title>T8. Server startup, TLS. Direct prerequisites: T4, T5, T6, T7.</title>
+  <rect x="216" y="144" width="36" height="24" rx="2"/>
+  <text x="234" y="160.5">T8</text>
+</g>
+<g id="task-9" data-task="9" class="node critical" tabindex="0" role="img" aria-label="T9. PostgreSQL, migrations. Direct prerequisites: T3.">
+  <title>T9. PostgreSQL, migrations. Direct prerequisites: T3.</title>
+  <rect x="156" y="222" width="36" height="24" rx="2"/>
+  <text x="174" y="238.5">T9</text>
+</g>
+<g id="task-10" data-task="10" class="node critical" tabindex="0" role="img" aria-label="T10. Cryptography, key management. Direct prerequisites: T3, T9.">
+  <title>T10. Cryptography, key management. Direct prerequisites: T3, T9.</title>
+  <rect x="222" y="222" width="36" height="24" rx="2"/>
+  <text x="240" y="238.5">T10</text>
+</g>
+<g id="task-11" data-task="11" class="node critical" tabindex="0" role="img" aria-label="T11. Auth use-case. Direct prerequisites: T4, T5, T8, T9, T10.">
+  <title>T11. Auth use-case. Direct prerequisites: T4, T5, T8, T9, T10.</title>
+  <rect x="282" y="222" width="36" height="24" rx="2"/>
+  <text x="300" y="238.5">T11</text>
+</g>
+<g id="task-12" data-task="12" class="node critical" tabindex="0" role="img" aria-label="T12. Records use-case. Direct prerequisites: T4, T6, T8, T9, T10, T11.">
+  <title>T12. Records use-case. Direct prerequisites: T4, T6, T8, T9, T10, T11.</title>
+  <rect x="342" y="222" width="36" height="24" rx="2"/>
+  <text x="360" y="238.5">T12</text>
+</g>
+<g id="task-13" data-task="13" class="node" tabindex="0" role="img" aria-label="T13. Uploads use-case. Direct prerequisites: T4, T7, T8, T9, T10, T11.">
+  <title>T13. Uploads use-case. Direct prerequisites: T4, T7, T8, T9, T10, T11.</title>
+  <rect x="342" y="312" width="36" height="24" rx="2"/>
+  <text x="360" y="328.5">T13</text>
+</g>
+<g id="task-14" data-task="14" class="node critical" tabindex="0" role="img" aria-label="T14. Sync use-case. Direct prerequisites: T4, T7, T8, T9, T11, T12, T13.">
+  <title>T14. Sync use-case. Direct prerequisites: T4, T7, T8, T9, T11, T12, T13.</title>
+  <rect x="402" y="222" width="36" height="24" rx="2"/>
+  <text x="420" y="238.5">T14</text>
+</g>
+<g id="task-15" data-task="15" class="node critical" tabindex="0" role="img" aria-label="T15. Shared client core. Direct prerequisites: T4, T11, T12, T13, T14.">
+  <title>T15. Shared client core. Direct prerequisites: T4, T11, T12, T13, T14.</title>
+  <rect x="462" y="222" width="36" height="24" rx="2"/>
+  <text x="480" y="238.5">T15</text>
+</g>
+<g id="task-16" data-task="16" class="node critical" tabindex="0" role="img" aria-label="T16. CLI client. Direct prerequisites: T15.">
+  <title>T16. CLI client. Direct prerequisites: T15.</title>
+  <rect x="516" y="222" width="36" height="24" rx="2"/>
+  <text x="534" y="238.5">T16</text>
+</g>
+<g id="task-17" data-task="17" class="node" tabindex="0" role="img" aria-label="T17. Testing and CI. Direct prerequisites: T2, T4, T8, T9, T10, T11, T12, T13, T14, T15, T16.">
+  <title>T17. Testing and CI. Direct prerequisites: T2, T4, T8, T9, T10, T11, T12, T13, T14, T15, T16.</title>
+  <rect x="540" y="120" width="36" height="24" rx="2"/>
+  <text x="558" y="136.5">T17</text>
+</g>
+<g id="task-18" data-task="18" class="node" tabindex="0" role="img" aria-label="T18. Documentation, MVP. Direct prerequisites: T2, T3, T10, T16, T17.">
+  <title>T18. Documentation, MVP. Direct prerequisites: T2, T3, T10, T16, T17.</title>
+  <rect x="594" y="162" width="36" height="24" rx="2"/>
+  <text x="612" y="178.5">T18</text>
+</g>
+<g id="task-19" data-task="19" class="node" tabindex="0" role="img" aria-label="T19. Metadata in the CLI. Direct prerequisites: T16, T18.">
+  <title>T19. Metadata in the CLI. Direct prerequisites: T16, T18.</title>
+  <rect x="654" y="108" width="36" height="24" rx="2"/>
+  <text x="672" y="124.5">T19</text>
+</g>
+<g id="task-20" data-task="20" class="node critical" tabindex="0" role="img" aria-label="T20. TLS and quick start. Direct prerequisites: T8, T15, T16, T18.">
+  <title>T20. TLS and quick start. Direct prerequisites: T8, T15, T16, T18.</title>
+  <rect x="654" y="222" width="36" height="24" rx="2"/>
+  <text x="672" y="238.5">T20</text>
+</g>
+<g id="task-21" data-task="21" class="node" tabindex="0" role="img" aria-label="T21. Fail-fast bootstrap. Direct prerequisites: T8, T9, T18.">
+  <title>T21. Fail-fast bootstrap. Direct prerequisites: T8, T9, T18.</title>
+  <rect x="654" y="318" width="36" height="24" rx="2"/>
+  <text x="672" y="334.5">T21</text>
+</g>
+<g id="task-22" data-task="22" class="node critical" tabindex="0" role="img" aria-label="T22. 70% coverage. Direct prerequisites: T17, T19, T20, T21.">
+  <title>T22. 70% coverage. Direct prerequisites: T17, T19, T20, T21.</title>
+  <rect x="708" y="222" width="36" height="24" rx="2"/>
+  <text x="726" y="238.5">T22</text>
+</g>
+<g id="task-23" data-task="23" class="node critical" tabindex="0" role="img" aria-label="T23. Release readiness re-check. Direct prerequisites: T19, T20, T21, T22.">
+  <title>T23. Release readiness re-check. Direct prerequisites: T19, T20, T21, T22.</title>
+  <rect x="756" y="222" width="36" height="24" rx="2"/>
+  <text x="774" y="238.5">T23</text>
+</g>
+<path d="M24 399H776" stroke="#526652"/>
+<path d="M25 426H55" stroke="#93a386" stroke-width="1.4" marker-end="url(#arrow)"/>
+<text x="66" y="431" class="legend">Prerequisite → dependent task</text>
+<path d="M491 426H521" stroke="#d7cd89" stroke-width="2.8" marker-end="url(#critical-arrow)"/>
+<text x="534" y="431" class="legend">Documented critical path</text>
+<path d="M24 451H776" stroke="#526652"/>
+<text x="24" y="488" class="heading">Tasks and prerequisites</text>
+<text x="776" y="487" class="legend" text-anchor="end">Hover over or focus a node to trace its links.</text>
+<path d="M24 509h353 M24 558h353 M24 607h353 M24 656h353 M24 705h353 M24 754h353 M24 803h353 M24 852h353 M24 901h353 M24 950h353 M24 999h353 M24 1048h353 M412 509h364 M412 558h364 M412 607h364 M412 656h364 M412 705h364 M412 754h364 M412 803h364 M412 852h364 M412 901h364 M412 950h364 M412 999h364" fill="none" stroke="#435446" stroke-width=".7" aria-hidden="true"/>
+<text x="24" y="530" class="mono task-id critical">T1</text>
+<text x="64" y="530" class="task-name">Repository layout</text>
+<text x="64" y="547" class="requires">No prerequisites</text>
+<text x="24" y="579" class="mono task-id">T2</text>
+<text x="64" y="579" class="task-name">Development tools</text>
+<text x="64" y="596" class="requires">After T1</text>
+<text x="24" y="628" class="mono task-id critical">T3</text>
+<text x="64" y="628" class="task-name">Domain model</text>
+<text x="64" y="645" class="requires">After T1</text>
+<text x="24" y="677" class="mono task-id">T4</text>
+<text x="64" y="677" class="task-name">gRPC contracts</text>
+<text x="64" y="694" class="requires">After T2, T3</text>
+<text x="24" y="726" class="mono task-id">T5</text>
+<text x="64" y="726" class="task-name">HTTP auth endpoints</text>
+<text x="64" y="743" class="requires">After T2, T3</text>
+<text x="24" y="775" class="mono task-id">T6</text>
+<text x="64" y="775" class="task-name">HTTP records endpoints</text>
+<text x="64" y="792" class="requires">After T2, T3</text>
+<text x="24" y="824" class="mono task-id">T7</text>
+<text x="64" y="824" class="task-name">HTTP sync/uploads/health</text>
+<text x="64" y="841" class="requires">After T2, T3</text>
+<text x="24" y="873" class="mono task-id">T8</text>
+<text x="64" y="873" class="task-name">Server startup, TLS</text>
+<text x="64" y="890" class="requires">After T4, T5, T6, T7</text>
+<text x="24" y="922" class="mono task-id critical">T9</text>
+<text x="64" y="922" class="task-name">PostgreSQL, migrations</text>
+<text x="64" y="939" class="requires">After T3</text>
+<text x="24" y="971" class="mono task-id critical">T10</text>
+<text x="64" y="971" class="task-name">Cryptography, key management</text>
+<text x="64" y="988" class="requires">After T3, T9</text>
+<text x="24" y="1020" class="mono task-id critical">T11</text>
+<text x="64" y="1020" class="task-name">Auth use-case</text>
+<text x="64" y="1037" class="requires">After T4, T5, T8, T9, T10</text>
+<text x="24" y="1069" class="mono task-id critical">T12</text>
+<text x="64" y="1069" class="task-name">Records use-case</text>
+<text x="64" y="1086" class="requires">After T4, T6, T8, T9, T10, T11</text>
+<text x="412" y="530" class="mono task-id">T13</text>
+<text x="452" y="530" class="task-name">Uploads use-case</text>
+<text x="452" y="547" class="requires">After T4, T7, T8, T9, T10, T11</text>
+<text x="412" y="579" class="mono task-id critical">T14</text>
+<text x="452" y="579" class="task-name">Sync use-case</text>
+<text x="452" y="596" class="requires">After T4, T7, T8, T9, T11, T12, T13</text>
+<text x="412" y="628" class="mono task-id critical">T15</text>
+<text x="452" y="628" class="task-name">Shared client core</text>
+<text x="452" y="645" class="requires">After T4, T11, T12, T13, T14</text>
+<text x="412" y="677" class="mono task-id critical">T16</text>
+<text x="452" y="677" class="task-name">CLI client</text>
+<text x="452" y="694" class="requires">After T15</text>
+<text x="412" y="726" class="mono task-id">T17</text>
+<text x="452" y="726" class="task-name">Testing and CI</text>
+<text x="452" y="743" class="requires">After T2, T4, T8, T9, T10, T11, T12, T13, T14, T15, T16</text>
+<text x="412" y="775" class="mono task-id">T18</text>
+<text x="452" y="775" class="task-name">Documentation, MVP</text>
+<text x="452" y="792" class="requires">After T2, T3, T10, T16, T17</text>
+<text x="412" y="824" class="mono task-id">T19</text>
+<text x="452" y="824" class="task-name">Metadata in the CLI</text>
+<text x="452" y="841" class="requires">After T16, T18</text>
+<text x="412" y="873" class="mono task-id critical">T20</text>
+<text x="452" y="873" class="task-name">TLS and quick start</text>
+<text x="452" y="890" class="requires">After T8, T15, T16, T18</text>
+<text x="412" y="922" class="mono task-id">T21</text>
+<text x="452" y="922" class="task-name">Fail-fast bootstrap</text>
+<text x="452" y="939" class="requires">After T8, T9, T18</text>
+<text x="412" y="971" class="mono task-id critical">T22</text>
+<text x="452" y="971" class="task-name">70% coverage</text>
+<text x="452" y="988" class="requires">After T17, T19, T20, T21</text>
+<text x="412" y="1020" class="mono task-id critical">T23</text>
+<text x="452" y="1020" class="task-name">Release readiness re-check</text>
+<text x="452" y="1037" class="requires">After T19, T20, T21, T22</text>
+</svg>

@@ -1,45 +1,49 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
     <head>
-        <meta charset="utf-8" />
-        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
         <meta
             name="description"
-            content="Robert Sabirov - Senior backend and full-stack engineer focused on Go, Node.js, React, TypeScript, security, and production systems."
-        />
-        <title>Robert Sabirov - Senior Backend / Full-Stack Engineer</title>
+            content="Robert Sabirov builds Go services and full-stack products, designs workflows for AI coding agents, and prototypes and evaluates models locally."
+        >
+        <title>Robert Sabirov - Senior Go and Full-Stack Engineer</title>
         <link
             rel="icon"
-            href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%231a1c1e'/%3E%3Ctext x='50%25' y='55%25' text-anchor='middle' font-family='monospace' font-size='25' font-weight='700' fill='%2383d17b'%3Ers%3C/text%3E%3C/svg%3E"
-        />
-        <link rel="stylesheet" href="./css/styles.css" />
-    </head>
-    <!-- Google tag (gtag.js) -->
-    <script
-        async
-        src="https://www.googletagmanager.com/gtag/js?id=G-Z00DJP3K54"
-    ></script>
-    <script>
-        window.dataLayer = window.dataLayer || [];
-        function gtag() {
-            dataLayer.push(arguments);
-        }
-        gtag("js", new Date());
+            href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23233b2d'/%3E%3Ctext x='50%25' y='55%25' text-anchor='middle' font-family='monospace' font-size='25' font-weight='700' fill='%23d4c77c'%3Ers%3C/text%3E%3C/svg%3E"
+        >
+        <link rel="stylesheet" href="./css/styles.css">
+        <script src="./js/project-carousel.js" defer></script>
+        <script src="./js/gophkeeper-gallery.js" defer></script>
+        <!-- Google tag (gtag.js) -->
+        <script
+            async
+            src="https://www.googletagmanager.com/gtag/js?id=G-Z00DJP3K54"
+        ></script>
+        <script>
+            window.dataLayer = window.dataLayer || [];
+            function gtag() {
+                dataLayer.push(arguments);
+            }
+            gtag("js", new Date());
 
-        gtag("config", "G-Z00DJP3K54");
-    </script>
-    <body>
+            gtag("config", "G-Z00DJP3K54");
+        </script>
+    </head>
+    <body id="top">
+        <a class="skip" href="#main">Skip to content</a>
         <header class="site-header">
             <nav class="nav" aria-label="Primary navigation">
-                <a class="brand" href="#top" aria-label="Robert Sabirov home">
+                <a class="brand" href="#top" aria-label="rs hydra13, back to top">
                     <span class="brand-mark">rs</span>
-                    <span>Robert Sabirov</span>
+                    <span>hydra13</span>
                 </a>
                 <div class="nav-links">
                     <a href="#skills">Skills</a>
                     <a href="#experience">Experience</a>
+                    <a href="#projects">Projects</a>
                 </div>
-                <div class="nav-actions" aria-label="Profile links">
+                <div class="nav-actions" role="group" aria-label="Contact and CV links">
                     <a
                         class="icon-link"
                         href="https://github.com/hydra13"
@@ -89,165 +93,165 @@
                     </a>
                     <a
                         class="button button-cv"
-                        href="./assets/CV-BE-Ext-26.pdf"
-                        download
-                        >Download CV</a
+                        href="./assets/CV-BE-Ext-26.pdf?v=62195b712436"
+                        download="CV-R.Sabirov.pdf"
                     >
+                        Download CV <span aria-hidden="true">↓</span>
+                    </a>
                 </div>
             </nav>
         </header>
 
-        <main id="top">
+        <main id="main">
             <section class="hero section-shell" aria-labelledby="hero-title">
                 <div class="hero-copy">
-                    <p class="eyebrow">Senior Backend / Full-Stack Engineer</p>
-                    <h1 id="hero-title">
-                        Go backend engineer with <span>full-stack range</span>.
-                    </h1>
+                    <p class="role">Senior Go &amp; full-stack engineer.</p>
+                    <h1 id="hero-title">Robert <span>Sabirov</span></h1>
                     <p class="lead">
-                        Software engineer focused on production Go backend
-                        services, high-scale delivery platforms, billing flows,
-                        CI/CD, application security, and full-stack product
-                        work with React, TypeScript, NestJS, and Node.js.
+                        I build Go services and full-stack products, from marketplace delivery at Avito
+                        to B2B checkout at YooMoney. In my own projects, I design workflows for AI coding
+                        agents, build local prototypes, and test how well models handle a specific task.
                     </p>
-
-                    <div class="stats" aria-label="Profile highlights">
-                        <div class="stat">
-                            <strong>14+</strong>
-                            <span
-                                >Years Across Backend, Frontend,
-                                Infrastructure, and Automation</span
-                            >
-                        </div>
-                        <div class="stat">
-                            <strong>Go</strong>
-                            <span
-                                >Microservices, PostgreSQL, Redis, gRPC, REST
-                                APIs, Billing Logic</span
-                            >
-                        </div>
-                        <div class="stat">
-                            <strong>Security</strong>
-                            <span
-                                >Threat Modeling, Risk Analysis, Security
-                                Champion Work, Secure-by-Design Practices</span
-                            >
-                        </div>
-                    </div>
                 </div>
-
-                <aside class="terminal" aria-label="Developer summary">
-                    <div class="terminal-bar" aria-hidden="true">
-                        <span></span>
-                        <span></span>
-                        <span></span>
+                <section class="project-carousel" aria-label="Featured projects" aria-live="off">
+                    <div class="assembly-controls" hidden>
+                        <button class="assembly-play" type="button" aria-label="Pause project rotation">Pause</button>
+                        <div class="assembly-pager">
+                            <button class="assembly-prev" type="button" aria-label="Previous project">←</button>
+                            <span class="assembly-position"></span>
+                            <button class="assembly-next" type="button" aria-label="Next project">→</button>
+                        </div>
                     </div>
-                    <div class="terminal-body">
-                        <p><span class="prompt">$</span> whoami</p>
-                        <p class="terminal-value">Robert Sabirov / hydra13</p>
-
-                        <p><span class="prompt">$</span> focus --current</p>
-                        <p class="terminal-value">
-                            <span class="terminal-key">Go</span>, PostgreSQL,
-                            Redis, gRPC, REST, CI/CD, Secure Backend
-                        </p>
-
-                        <p><span class="prompt">$</span> experience --recent</p>
-                        <p class="terminal-value">
-                            High-Scale Delivery Marketplace, Billing Systems,
-                            Delivery Subsidies, Tariffs, Internal APIs
-                        </p>
-
-                        <p>
-                            <span class="prompt">$</span> experience
-                            --previously
-                        </p>
-                        <p class="terminal-value">
-                            React TypeScript Product Flows, NestJS/BFF,
-                            Payment Integrations, Infrastructure Tooling,
-                            C++/Qt Systems
-                        </p>
+                    <div class="assembly-stage">
+                        <div class="assembly-slides">
+                            <a class="assembly" href="#gophkeeper">
+                                <figure>
+                                    <img src="./assets/gophkeeper-assembly.svg" width="600" height="358"
+                                        alt="A task diagram connects four GophKeeper clients: a web workspace, desktop form, terminal UI, and command line.">
+                                    <figcaption>
+                                        <strong>GophKeeper</strong>
+                                        <small>A Go password manager built end to end with my AI workflow</small>
+                                    </figcaption>
+                                </figure>
+                            </a>
+                            <a class="assembly" href="#h13-transcriber">
+                                <figure>
+                                    <img src="./assets/transcriber-assembly.svg" width="600" height="358"
+                                        alt="Exploded view of H13Transcriber's React editor, Go backend, and local whisper.cpp engine.">
+                                    <figcaption>
+                                        <strong>H13Transcriber</strong>
+                                        <small>Offline transcription</small>
+                                    </figcaption>
+                                </figure>
+                            </a>
+                            <a class="assembly" href="#qwen-lora">
+                                <figure>
+                                    <img src="./assets/qwen-assembly.svg" width="600" height="358"
+                                        alt="Thirty held-out prompts feed a Qwen3 model with a removable LoRA adapter.">
+                                    <figcaption>
+                                        <strong>Qwen3 with LoRA</strong>
+                                        <small>Local model evaluation</small>
+                                    </figcaption>
+                                </figure>
+                            </a>
+                            <a class="assembly" href="#shortify">
+                                <figure>
+                                    <img src="./assets/shortify-assembly.svg" width="600" height="358"
+                                        alt="HTTP and gRPC share a URL lookup table used for browser redirects.">
+                                    <figcaption>
+                                        <strong>Shortify</strong>
+                                        <small>URL shortener in Go</small>
+                                    </figcaption>
+                                </figure>
+                            </a>
+                        </div>
                     </div>
-                </aside>
+                </section>
+                <div class="stats" role="group" aria-label="Profile highlights">
+                    <div class="stat"><strong>14+</strong><span>years in software development</span></div>
+                    <div class="stat"><strong>B2B</strong><span>contracts</span></div>
+                    <div class="stat"><strong>Full Stack</strong><span>Go, JS/TS, AI, Security</span></div>
+                </div>
             </section>
 
-            <section
-                id="skills"
-                class="section-shell content-section"
-                aria-labelledby="skills-title"
-            >
+            <section id="skills" class="section-shell content-section" aria-labelledby="skills-title">
                 <div class="section-heading">
-                    <h2 id="skills-title">Main Skills</h2>
+                    <h2 id="skills-title">Technical skills</h2>
                 </div>
 
-                <div class="skill-grid" aria-label="Technology stack">
-                    <div
-                        class="skill primary"
-                        title="Golang"
-                        aria-label="Golang"
-                    >
-                        <img
-                            class="go-wordmark"
-                            src="./assets/icons/go-wordmark.svg"
-                            alt=""
-                        />
-                    </div>
-                    <div
-                        class="skill"
-                        title="TypeScript"
-                        aria-label="TypeScript"
-                    >
-                        <img src="./assets/icons/typescript.svg" alt="" />
-                    </div>
-                    <div
-                        class="skill"
-                        title="JavaScript"
-                        aria-label="JavaScript"
-                    >
-                        <img src="./assets/icons/javascript.svg" alt="" />
-                    </div>
-                    <div class="skill" title="Python" aria-label="Python">
-                        <img src="./assets/icons/python.svg" alt="" />
-                    </div>
-                    <div class="skill" title="Node.js" aria-label="Node.js">
-                        <img src="./assets/icons/nodejs.svg" alt="" />
-                    </div>
-                    <div
-                        class="skill primary"
-                        title="PostgreSQL"
-                        aria-label="PostgreSQL"
-                    >
-                        <img src="./assets/icons/postgresql.svg" alt="" />
-                    </div>
-                    <div class="skill" title="React" aria-label="React">
-                        <img src="./assets/icons/react.svg" alt="" />
-                    </div>
-                    <div class="skill" title="Jest" aria-label="Jest">
-                        <img src="./assets/icons/jest.svg" alt="" />
-                    </div>
-                    <div class="skill" title="Git" aria-label="Git">
-                        <img src="./assets/icons/git.svg" alt="" />
-                    </div>
-                    <div class="skill" title="GitHub" aria-label="GitHub">
-                        <img
-                            class="icon-invert"
-                            src="./assets/icons/github.svg"
-                            alt=""
-                        />
-                    </div>
-                    <div class="skill" title="C++" aria-label="C++">
-                        <img src="./assets/icons/cplusplus.svg" alt="" />
-                    </div>
-                    <div class="skill" title="Qt" aria-label="Qt">
-                        <img src="./assets/icons/qt.svg" alt="" />
-                    </div>
-                    <div class="skill" title="Linux" aria-label="Linux">
-                        <img
-                            class="icon-invert"
-                            src="./assets/icons/linux.svg"
-                            alt=""
-                        />
-                    </div>
+                <div class="tool-spread">
+                    <dl class="toolkit">
+                        <div><dt>whoami</dt><dd>Robert Sabirov / hydra13</dd></div>
+                        <div><dt>stack --backend</dt><dd>Go, PostgreSQL, gRPC, REST</dd></div>
+                        <div><dt>stack --web</dt><dd>React, TypeScript, Node.js, NestJS</dd></div>
+                        <div><dt>tools --local</dt><dd>whisper.cpp, Qwen3, Go pprof</dd></div>
+
+                    </dl>
+                    <ul class="skill-grid">
+                        <li class="skill primary" title="Go">
+                            <img class="go-wordmark" src="./assets/icons/go-wordmark.svg" alt=""><span>Go</span>
+                        </li>
+                        <li class="skill" title="TypeScript">
+                            <img src="./assets/icons/typescript.svg" alt=""><span>TypeScript</span>
+                        </li>
+                        <li class="skill" title="JavaScript">
+                            <img src="./assets/icons/javascript.svg" alt=""><span>JavaScript</span>
+                        </li>
+                        <li class="skill" title="Python">
+                            <img src="./assets/icons/python.svg" alt=""><span>Python</span>
+                        </li>
+                        <li class="skill" title="Node.js">
+                            <img src="./assets/icons/nodejs.svg" alt=""><span>Node.js</span>
+                        </li>
+                        <li class="skill primary" title="PostgreSQL">
+                            <img src="./assets/icons/postgresql.svg" alt=""><span>PostgreSQL</span>
+                        </li>
+                        <li class="skill" title="React">
+                            <img src="./assets/icons/react.svg" alt=""><span>React</span>
+                        </li>
+                        <li class="skill" title="Jest">
+                            <img src="./assets/icons/jest.svg" alt=""><span>Jest</span>
+                        </li>
+                        <li class="skill" title="Git">
+                            <img src="./assets/icons/git.svg" alt=""><span>Git</span>
+                        </li>
+                        <li class="skill" title="GitHub">
+                            <img class="icon-invert" src="./assets/icons/github.svg" alt=""><span>GitHub</span>
+                        </li>
+                        <li class="skill" title="C++">
+                            <img src="./assets/icons/cplusplus.svg" alt=""><span>C++</span>
+                        </li>
+                        <li class="skill" title="Qt">
+                            <img src="./assets/icons/qt.svg" alt=""><span>Qt</span>
+                        </li>
+                        <li class="skill" title="Linux">
+                            <img class="icon-invert" src="./assets/icons/linux.svg" alt=""><span>Linux</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="ai-practice">
+                    <h3>How I use AI</h3>
+                    <dl>
+                        <div>
+                            <dt>Agent workflows</dt>
+                            <dd>I split features into tasks with acceptance criteria, give agents separate Git
+                                worktrees, and check the result against the original requirements. That's how
+                                I found a missing CLI feature in <a href="#gophkeeper">GophKeeper</a>.</dd>
+                        </div>
+                        <div>
+                            <dt>Local prototypes</dt>
+                            <dd>I connect models to tools I can use on my Mac. For
+                                <a href="#h13-transcriber">H13Transcriber</a>, I wired whisper.cpp into a Go
+                                desktop app so I could transcribe and edit interviews without uploading the audio.</dd>
+                        </div>
+                        <div>
+                            <dt>Model evaluation</dt>
+                            <dd>I test models on held-out examples and inspect the scoring rules. In my
+                                <a href="#qwen-lora">Qwen3 experiment</a>, allowing a final period changed the base
+                                model's numeric score from 1/24 to 21/24 on the same replies.</dd>
+                        </div>
+                    </dl>
                 </div>
             </section>
 
@@ -266,15 +270,15 @@
                             <h3>Senior Software Engineer - Go / React</h3>
                             <p>Avito</p>
                         </div>
-                        <time>Apr 2023 - Present</time>
-                        <p>
-                            Backend-first full-stack work in a high-scale
-                            delivery marketplace: production Go services,
-                            PostgreSQL, Redis, gRPC, REST APIs, CI/CD,
-                            delivery subsidies, transaction tariffs,
-                            pay-per-view billing, seller-side React flows,
-                            threat modeling, and Security Champion work.
-                        </p>
+                        <p class="experience-detail">Joined <time datetime="2023-04">Apr 2023</time></p>
+                        <div class="experience-copy">
+                            <p>I led the migration of a delivery API to a standalone Go service,
+                                moved live traffic to it, and added monitoring for critical operations.
+                                Existing clients kept the same API contract.</p>
+                            <p>For a seller-funded delivery experiment, I worked on both the
+                                backend and the React and TypeScript interface, keeping delivery
+                                settings consistent with what sellers chose when creating a listing.</p>
+                        </div>
                     </article>
 
                     <article class="experience-item">
@@ -282,11 +286,10 @@
                             <h3>Independent Software Engineer</h3>
                             <p>Sabir LLC</p>
                         </div>
-                        <time>Apr 2011 - Present</time>
+                        <p class="experience-detail">Started <time datetime="2011-04">Apr 2011</time></p>
                         <p>
-                            Consulting, mentoring, training, MVPs, prototypes,
-                            code review, architecture feedback, automation, and
-                            AI-assisted development workflow experiments.
+                            I built prototypes, reviewed code and architecture, and mentored developers.
+                            I helped turn early product ideas into requirements and working software.
                         </p>
                     </article>
 
@@ -295,12 +298,12 @@
                             <h3>Senior Software Engineer - FinTech / B2B Payments</h3>
                             <p>YooMoney</p>
                         </div>
-                        <time>Sep 2021 - Apr 2023</time>
+                        <p class="experience-detail"><time datetime="2021-09">Sep 2021</time> – <time datetime="2023-04">Apr 2023</time></p>
                         <p>
-                            B2B payment scenarios in a regulated fintech
-                            environment with React, TypeScript, Jest, NestJS
-                            BFF/backend-facing services, payment integrations,
-                            product flows, and technical decision-making.
+                            I integrated payment methods into B2B checkout across a React and
+                            TypeScript frontend and a Node.js backend built with NestJS. I helped
+                            migrate checkout from legacy JavaScript in stages and added dashboards
+                            to monitor the rollout.
                         </p>
                     </article>
 
@@ -309,12 +312,11 @@
                             <h3>Software Engineer - Infrastructure / SRE Tooling</h3>
                             <p>Yandex</p>
                         </div>
-                        <time>Jan 2020 - Aug 2021</time>
+                        <p class="experience-detail"><time datetime="2020-01">Jan 2020</time> – <time datetime="2021-08">Aug 2021</time></p>
                         <p>
-                            Internal services, developer tools, CLI utilities,
-                            npm packages, automation, CI/CD-adjacent workflows,
-                            ClickHouse, monitoring, metrics, dashboards,
-                            Node.js, Go, TypeScript, and Python.
+                            I built Go and Node.js services, CLI tools, and npm packages for teams
+                            running Yandex Search. I worked with ClickHouse and monitoring dashboards
+                            and migrated internal packages from JavaScript to TypeScript.
                         </p>
                     </article>
 
@@ -323,12 +325,11 @@
                             <h3>Senior Software Engineer / Team Lead</h3>
                             <p>Confidential Enterprise Software Company</p>
                         </div>
-                        <time>Apr 2014 - Jan 2020</time>
+                        <p class="experience-detail"><time datetime="2014-04">Apr 2014</time> – <time datetime="2020-01">Jan 2020</time></p>
                         <p>
-                            C++/Qt desktop and network applications, Node.js
-                            services, SQL, Elasticsearch, internal dashboards,
-                            infrastructure automation, and technical
-                            coordination.
+                            I developed multithreaded C++/Qt applications for networking and
+                            binary protocol processing. I coordinated work on desktop applications,
+                            Node.js APIs, and an internal operations dashboard.
                         </p>
                     </article>
 
@@ -337,15 +338,160 @@
                             <h3>Industrial Automation Software Engineer</h3>
                             <p>Cold Express Ltd.</p>
                         </div>
-                        <time>Mar 2012 - Mar 2014</time>
+                        <p class="experience-detail"><time datetime="2012-03">Mar 2012</time> – <time datetime="2014-03">Mar 2014</time></p>
                         <p>
-                            SCADA, PLC-based solutions, C++, C#, Siemens S7-300,
-                            TIA Portal, Step 7, SCL, FBD, WinCC, and
-                            operator-facing software.
+                            I developed control software and operator interfaces for industrial
+                            automation systems using C++, C#, and Siemens PLC and SCADA tools.
                         </p>
                     </article>
                 </div>
             </section>
+
+            <section id="projects" class="section-shell content-section" aria-labelledby="projects-title">
+                <div class="section-heading">
+                    <h2 id="projects-title">Selected projects</h2>
+                </div>
+                <div class="project-grid">
+                    <article id="gophkeeper" class="project-card project-feature">
+                        <div>
+                            <h3>GophKeeper</h3>
+                            <p>I built GophKeeper from start to finish with AI coding agents. The Go server and
+                                command-line client passed MVP review. I also built prototypes for the web,
+                                desktop, and terminal (TUI).</p>
+                            <p>I designed the workflow around 23 tasks with acceptance criteria. Agents could
+                                build record handling and file uploads in parallel. Both had to be ready
+                                before work on sync could start.</p>
+                            <p>During review, I found that the server stored custom metadata but the CLI had no
+                                way to enter it. The CLI now lets users add, edit, and sync a note with its metadata.</p>
+                            <div class="project-links">
+                                <a href="https://github.com/hydra13/gophkeeper/blob/main/.memory-bank/steps.md">Task plan on GitHub</a>
+                                <a href="https://github.com/hydra13/gophkeeper#try-the-cli">CLI walkthrough</a>
+                            </div>
+                        </div>
+                        <div class="project-gallery" role="group" aria-label="GophKeeper project views">
+                            <div class="gallery-controls" hidden>
+                                <div class="gallery-picker" role="group" aria-label="Choose a view"></div>
+                                <div class="gallery-arrows">
+                                    <button type="button" class="gallery-prev"><span aria-hidden="true">←</span> Previous</button>
+                                    <button type="button" class="gallery-next">Next <span aria-hidden="true">→</span></button>
+                                </div>
+                            </div>
+                            <div class="gallery-views">
+                                <a class="gallery-slide" href="./assets/gophkeeper/web-workspace.png">
+                                    <figure>
+                                        <img src="./assets/gophkeeper/web-workspace.png" width="1250" height="660" loading="lazy"
+                                            alt="Two records in the web workspace with the selected note open.">
+                                        <figcaption>
+                                            <strong>Web</strong>
+                                            <span>The React workspace prototype reads the selected note over REST.</span>
+                                            <span class="gallery-open" id="web-open">Open full-size Web screenshot</span>
+                                        </figcaption>
+                                    </figure>
+                                </a>
+                                <a class="gallery-slide" href="./assets/gophkeeper/desktop-add.png">
+                                    <figure>
+                                        <img src="./assets/gophkeeper/desktop-add.png" width="1250" height="740" loading="lazy"
+                                            alt="The Add record form with a file path for a binary attachment.">
+                                        <figcaption>
+                                            <strong>Desktop</strong>
+                                            <span>The Wails prototype adds a file by path. This view runs in a browser
+                                                through the Wails development server with live Go bindings.</span>
+                                            <span class="gallery-open" id="desktop-open">Open full-size Desktop screenshot</span>
+                                        </figcaption>
+                                    </figure>
+                                </a>
+                                <a class="gallery-slide" href="./assets/gophkeeper/tui.png">
+                                    <figure>
+                                        <img src="./assets/gophkeeper/tui.png" width="1779" height="546" loading="lazy"
+                                            alt="A travel note selected in the terminal record list, with its contents alongside.">
+                                        <figcaption>
+                                            <strong>TUI</strong>
+                                            <span>The Terminal UI prototype shows the selected record's payload and metadata beside the list.</span>
+                                            <span class="gallery-open" id="tui-open">Open full-size TUI screenshot</span>
+                                        </figcaption>
+                                    </figure>
+                                </a>
+                                <a class="gallery-slide" href="./assets/gophkeeper/cli.png">
+                                    <figure>
+                                        <img src="./assets/gophkeeper/cli.png" width="1197" height="426" loading="lazy"
+                                            alt="A terminal session running add, get, and sync for a release note.">
+                                        <figcaption>
+                                            <strong>CLI</strong>
+                                            <span>The reviewed MVP CLI adds a note with metadata, reads it back by name, and syncs it with the server.</span>
+                                            <span class="gallery-open" id="cli-open">Open full-size CLI screenshot</span>
+                                        </figcaption>
+                                    </figure>
+                                </a>
+                                <a class="gallery-slide" href="./assets/gophkeeper/dependency-graph.svg">
+                                    <figure>
+                                        <img src="./assets/gophkeeper/dependency-preview.svg" width="800" height="450" loading="lazy"
+                                            alt="All 23 tasks and 80 direct dependencies. The critical path runs across the center from T1 to T23.">
+                                        <figcaption>
+                                            <strong>Task graph</strong>
+                                            <span data-announce>The plan connects 23 tasks with 80 direct dependencies. The heavier arrows mark the critical path.</span>
+                                            <span class="gallery-open">Open graph and task names</span>
+                                        </figcaption>
+                                    </figure>
+                                </a>
+                            </div>
+                            <span class="gallery-status" role="status" aria-atomic="true"></span>
+                        </div>
+                    </article>
+
+                    <article id="h13-transcriber" class="project-card">
+                        <div class="transcriber-copy">
+                            <h3>H13Transcriber</h3>
+                        <p>I built a macOS app for transcribing interviews offline. Its Go backend decodes
+                            MP3 and WAV files and runs whisper.cpp locally once the model is downloaded.</p>
+                        <p>The React editor puts the whole transcript in one text field so I can correct
+                            it before exporting to Markdown.</p>
+                        <div class="project-links">
+                            <a href="./assets/h13-transcriber.png">Open screenshot</a>
+                            <a href="https://github.com/hydra13/h13-transcriber">H13Transcriber on GitHub</a>
+                        </div>
+                        </div>
+                        <a class="transcriber-screen" href="./assets/h13-transcriber.png" aria-label="Open full-size H13Transcriber screenshot">
+                            <img src="./assets/h13-transcriber.png" width="2360" height="1520" loading="lazy"
+                                alt="H13Transcriber desktop window with the transcript editor and audio controls.">
+                        </a>
+                    </article>
+
+                    <article id="qwen-lora" class="project-card">
+                        <h3>Fine-tuning Qwen3 with LoRA</h3>
+                        <p>I ran Qwen3-0.6B on the same 30 held-out arithmetic prompts with and without
+                            a LoRA adapter. I scored the output format separately from the numeric answer.</p>
+                        <table class="results">
+                            <caption>Responses that met each requirement</caption>
+                            <thead>
+                                <tr><th scope="col">Requirement</th><th scope="col">Base</th><th scope="col">+ LoRA</th></tr>
+                            </thead>
+                            <tbody>
+                                <tr><th scope="row">Strict one-line answer</th><td>0/24</td><td>23/24</td></tr>
+                                <tr><th scope="row">Exact refusal</th><td>0/6</td><td>4/6</td></tr>
+                            </tbody>
+                        </table>
+                        <div class="project-links">
+                            <a href="https://github.com/hydra13/local-slm-lora-fine-tune#results-on-the-held-out-questions">Results and all 30 answer pairs</a>
+                        </div>
+                    </article>
+
+                    <article id="shortify" class="project-card">
+                        <h3>Shortify</h3>
+                        <p>I wrote this URL shortener by hand in Go. Its HTTP and gRPC APIs
+                            share storage, so a link created over gRPC opens in a browser.</p>
+                        <p>After switching gzip libraries, I compared two 30-second heap profiles with
+                            pprof to see how much of the change in sampled live heap bytes came from each encoder.</p>
+                        <div class="project-links">
+                            <a href="https://github.com/hydra13/shortify/blob/v2/docs/performance.md">pprof case study</a>
+                            <a href="https://github.com/hydra13/shortify">Shortify on GitHub</a>
+                        </div>
+                    </article>
+                </div>
+            </section>
         </main>
+        <footer class="section-shell">
+            <span>Robert Sabirov</span>
+            <a href="#top">Back to top ↑</a>
+        </footer>
     </body>
 </html>

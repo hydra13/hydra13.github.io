@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="358" viewBox="0 0 600 358">
+  <title>H13Transcriber components</title>
+  <desc>A section drawing of the transcript editor, the Go backend that decodes the audio, and the local whisper.cpp engine.</desc>
+  <defs>
+    <pattern id="grid" width="15" height="15" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r=".7" fill="#68806b" opacity=".48"/>
+    </pattern>
+    <pattern id="hatch" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(32)">
+      <path d="M0 0v5" stroke="#92a68a" stroke-width="1"/>
+    </pattern>
+    <g id="tick" fill="none" stroke="#9cab87" stroke-width=".8">
+      <path d="M-5 0H5m-5-5v10"/>
+    </g>
+    <g id="lower-board">
+      <path d="M0 0h214v162H0z" fill="#263e30" stroke="#a9b592" stroke-width="1.5"/>
+      <path d="M5 5h204v152H5z" fill="none" stroke="#788e73"/>
+      <g fill="#283b2e" stroke="#bec2a1" stroke-width="1.4">
+        <circle cx="11" cy="12" r="2"/><circle cx="203" cy="12" r="2"/>
+        <circle cx="11" cy="150" r="2"/><circle cx="203" cy="150" r="2"/>
+      </g>
+    </g>
+  </defs>
+
+  <rect x="10" y="12" width="580" height="334" fill="url(#grid)"/>
+  <g stroke="#c6bb7c" fill="none" stroke-width="1" stroke-dasharray="3 5" opacity=".8">
+    <path d="M79 94v134m197-206v135m101-79v135M181 148v135"/>
+  </g>
+
+  <!-- Local speech engine. Parallel tracks converge on the model package. -->
+  <path d="M64 224l218-79 112 62v9l-219 79-111-62z" fill="#223b2c" stroke="#879b80"/>
+  <path d="M64 224l111 62v9L64 233z" fill="url(#hatch)" stroke="#819479"/>
+  <g transform="matrix(1.02 -.37 .69 .38 64 224)" stroke-linejoin="round">
+    <use href="#lower-board"/>
+    <g fill="none" stroke="#8fa57d" stroke-width="1.3">
+      <path d="M17 33h50l20 20h15m-85-10h39l19 20h27m-85-9h29l18 19h38m-85-8h18l18 18h49M17 135h31l25-26h31m-87 16h20l26-26h41m51-32h17l16-18h12m-45 30h25l12-12h8m-45 24h45m-45 11h20l16 16h9"/>
+    </g>
+    <path d="M97 47h63v71H97z" fill="#202f26" stroke="#bcc69d" stroke-width="2"/>
+    <path d="M104 54h48v57h-48z" fill="url(#hatch)" stroke="#889b79"/>
+    <g fill="none" stroke="#b8c194" stroke-width="2">
+      <path d="M103 46v-6m8 6v-6m8 6v-6m8 6v-6m8 6v-6m8 6v-6m8 6v-6M103 119v6m8-6v6m8-6v6m8-6v6m8-6v6m8-6v6m8-6v6"/>
+    </g>
+  </g>
+
+  <!-- Audio decoding in the Go backend. -->
+  <path d="M64 166l218-79 112 62v7l-219 79-111-62z" fill="#2c4433" stroke="#93a386"/>
+  <path d="M64 166l111 62v7l-111-62z" fill="url(#hatch)" stroke="#8d9f82"/>
+  <g transform="matrix(1.02 -.37 .69 .38 64 166)" stroke-linejoin="round">
+    <use href="#lower-board"/>
+    <rect x="22" y="33" width="167" height="96" fill="#293d30" stroke="#9aab89"/>
+    <g stroke="#71886d" stroke-width="1">
+      <path d="M31 55h149M31 78h149M31 101h149m-125-61v81m26-81v81m26-81v81m26-81v81m26-81v81" fill="none"/>
+    </g>
+    <path d="M30 80h7l3-7 3 12 4-21 3 34 3-44 4 57 4-64 4 49 4-32 4 22 4-11 5 8 4-18 4 23 5-33 4 49 4-66 4 76 4-64 4 38 4-19 4 8 4-15 4 23 4-34 4 44 4-37 4 20 4-13 3 8h7" fill="none" stroke="#d4c784" stroke-width="2.1"/>
+  </g>
+
+  <!-- Transcript editor. -->
+  <path d="M64 107l218-79 112 62v6l-219 79-111-62z" fill="#364b39" stroke="#b5bea2"/>
+  <path d="M64 107l111 62v6L64 113z" fill="url(#hatch)" stroke="#a6b297"/>
+  <g transform="matrix(1.02 -.37 .69 .38 64 107)" stroke-linejoin="round">
+    <path d="M0 0h214v162H0z" fill="#405741" stroke="#d0d5b9" stroke-width="1.7"/>
+    <path d="M7 7h200v146H7z" fill="#293f30" stroke="#b5c2a2"/>
+    <path d="M7 29h200M54 29v124" fill="none" stroke="#bac5a5"/>
+    <g fill="#c1c69e"><circle cx="14" cy="17" r="2"/><circle cx="23" cy="17" r="2"/><circle cx="32" cy="17" r="2"/></g>
+    <g stroke="#8da383" fill="none" stroke-width="2">
+      <path d="M15 46h27m-27 11h22m-22 11h26m-26 11h16"/>
+    </g>
+    <path d="M67 43h65" stroke="#d3cb91" stroke-width="3"/>
+    <g stroke="#b1bda0" fill="none" stroke-width="2">
+      <path d="M67 59h119M67 68h105m-105 9h116m-116 9h60m-60 15h117m-117 9h95m-95 9h113m-113 9h85"/>
+    </g>
+  </g>
+
+  <g fill="none" stroke="#c3bf8a" stroke-width="1">
+    <path d="M366 77l39-17h43M379 143l29-13h40m-65 74 28-13h37"/>
+    <g fill="#d9cb86"><circle cx="366" cy="77" r="2.7"/><circle cx="379" cy="143" r="2.7"/><circle cx="383" cy="204" r="2.7"/></g>
+  </g>
+  <g fill="#e1dec2" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13">
+    <text x="458" y="64">React editor</text>
+    <text x="458" y="134">Go backend</text>
+    <text x="458" y="195">whisper.cpp</text>
+  </g>
+  <g opacity=".8"><use href="#tick" x="17" y="18"/><use href="#tick" x="581" y="18"/><use href="#tick" x="17" y="339"/><use href="#tick" x="581" y="339"/></g>
+</svg>

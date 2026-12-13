@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="358" viewBox="0 0 600 358" role="img" aria-labelledby="title description">
+  <title id="title">Qwen3 with a removable LoRA adapter</title>
+  <desc id="description">A bank of thirty held-out prompts feeds a Qwen3-0.6B model drawn as a matrix carrier. A separate LoRA adapter aligns with the carrier for a paired comparison.</desc>
+  <defs>
+    <pattern id="grid" width="15" height="15" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".7" fill="#68806b" opacity=".48"/></pattern>
+    <pattern id="hatch" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(32)"><path d="M0 0v5" stroke="#92a68a" stroke-width=".8"/></pattern>
+    <path id="tick" d="M-5 0H5m-5-5v10" fill="none" stroke="#9cab87" stroke-width=".8"/>
+  </defs>
+  <rect x="10" y="12" width="580" height="334" fill="url(#grid)"/>
+  <g opacity=".8"><use href="#tick" x="17" y="18"/><use href="#tick" x="581" y="18"/><use href="#tick" x="17" y="339"/><use href="#tick" x="581" y="339"/></g>
+
+  <!-- Matrix carrier. The removable adapter is registered against the same base. -->
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <g fill="none" stroke="#92a27e" stroke-width="1" stroke-dasharray="3 5">
+      <path d="M206 86v64m78-96v64m46-39v65m-78-32v64"/>
+    </g>
+    <g transform="matrix(.98 -.40 .65 .45 108 174)">
+      <g fill="none" stroke="#bdc4a0" stroke-width="3">
+        <path d="M13 -3h161m-161 135h161" stroke-dasharray="2 7"/>
+        <path d="M-5 9v107M195 9v107" stroke-dasharray="2 7"/>
+      </g>
+      <path d="M0 0h190v128H0z" fill="#263e30" stroke="#c3cba7" stroke-width="2.1"/>
+      <path d="M6 6h178v116H6z" fill="none" stroke="#839978"/>
+      <g fill="#203528" stroke="#aab692" stroke-width="1.3">
+        <circle cx="11" cy="12" r="2"/><circle cx="179" cy="12" r="2"/>
+        <circle cx="11" cy="115" r="2"/><circle cx="179" cy="115" r="2"/>
+      </g>
+      <g fill="none" stroke="#90a27e" stroke-width="1.5">
+        <path d="M14 37h15l14 12h10M14 49h10l10 10h19M14 64h12l9 8h18M14 94h19l9-10h11m89-44h13l15-18h8m-36 32h14l13-14h9m-36 28h36m-36 16h11l14 13h11"/>
+      </g>
+      <rect x="51" y="24" width="91" height="80" rx="3" fill="#354d39" stroke="#d0cea7" stroke-width="2"/>
+      <rect x="59" y="31" width="74" height="65" fill="#293d30" stroke="#98ac87"/>
+      <g stroke="#829b7c" fill="#405740" stroke-width="1.25">
+        <path d="M64 37h17v18H64zm22 0h17v18H86zm22 0h17v18h-17zM64 60h17v13H64zm22 0h17v13H86zm22 0h17v13h-17zM64 78h17v12H64zm22 0h17v12H86zm22 0h17v12h-17z"/>
+      </g>
+      <g fill="none" stroke="#bdc69b" stroke-width="1.25">
+        <path d="M64 103v7m8-7v7m8-7v7m8-7v7m8-7v7m8-7v7m8-7v7m8-7v7m8-7v7M64 24v-7m8 7v-7m8 7v-7m8 7v-7m8 7v-7m8 7v-7m8 7v-7m8 7v-7m8 7v-7"/>
+      </g>
+    </g>
+    <path d="m108 174 83 58 186-76v8l-186 76-83-58z" fill="#304733" stroke="#a9b592" stroke-width="1.3"/>
+    <path d="m108 174 83 58v8l-83-58z" fill="url(#hatch)" stroke="#99aa88"/>
+
+    <!-- Two narrow matrices on the adapter illustrate the low-rank update. -->
+    <path d="m197 85 85-35 60 41v6l-86 35-59-41z" fill="#354b37" stroke="#c5c6a0" stroke-width="1.3"/>
+    <path d="m197 85 60 41v6l-60-41z" fill="url(#hatch)" stroke="#99a888"/>
+    <g transform="matrix(.98 -.40 .65 .45 197 85)">
+      <path d="M0 0h87v91H0z" fill="#405740" stroke="#d3cf9f" stroke-width="1.7"/>
+      <path d="M5 5h77v80H5z" fill="#2c4030" stroke="#8da17c"/>
+      <path d="M13 21h19v49H13zm29-2h31v18H42z" fill="#bcb77b" stroke="#dfcf89" stroke-width="1.6"/>
+      <path d="M19 22v47m6-47v47m-11-40h17m-17 8h17m-17 8h17m-17 8h17m-17 8h17m14-36h27m-27 6h27m-23-11v16m7-16v16m7-16v16" fill="none" stroke="#42573d" stroke-width="1"/>
+      <g fill="none" stroke="#bdc69b" stroke-width="1.6"><path d="M42 47h28m-28 9h20m-20 9h27"/></g>
+    </g>
+
+    <!-- The same prompt deck supplies both runs. -->
+    <g fill="none" stroke="#bdc288" stroke-width="1.4">
+      <path d="m178 263 23-10 8-13m3-10 4-6m-2 2-1 6m5-4-5 4"/>
+    </g>
+    <g transform="matrix(.86 -.33 .57 .44 49 252)">
+      <path d="m0 11 15-11h111v77H0z" transform="translate(0 26)" fill="#263e30" stroke="#8da284" stroke-width="1.4"/>
+      <path d="m0 11 15-11h111v77H0z" transform="translate(0 16)" fill="#304735" stroke="#a5b494" stroke-width="1.5"/>
+      <path d="m0 11 15-11h111v77H0z" transform="translate(0 7)" fill="#344c38" stroke="#a5b494" stroke-width="1.5"/>
+      <path d="m0 11 15-11h111v77H0z" fill="#40553d" stroke="#c9ccaa" stroke-width="1.7"/>
+      <path d="M12 18h102m-102 44h102" fill="none" stroke="#9aad89"/>
+      <g fill="none" stroke="#d1ca96" stroke-width="7">
+        <path d="M14 27h91m-84 10h78m-85 10h98" stroke-dasharray="3 5 3 12 3 6"/>
+      </g>
+    </g>
+  </g>
+  <g fill="none" stroke="#c3bf8a" stroke-width="1.2">
+    <path d="m320 78 54-22h26m-55 114 37 16h22M111 279v27h26"/>
+    <g fill="#d9cb86"><circle cx="320" cy="78" r="2.7"/><circle cx="345" cy="170" r="2.7"/><circle cx="111" cy="279" r="2.7"/></g>
+  </g>
+  <g fill="#e1dec2" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="19">
+    <text x="410" y="62">LoRA adapter</text>
+    <text x="414" y="192">Qwen3-0.6B</text>
+    <text x="147" y="312">30 prompts</text>
+  </g>
+</svg>
